@@ -1,0 +1,2 @@
+ac406f1a15a831183e0e25573f24c116377de5b62e26ebfba1298647e8556553  Akane-450/adapter_config.json
+769c3015cd02e9e3528be63963cb7c8682ebd396b978be79a2d2a27414bac3cd  Akane-450/adapter_model.safetensors
